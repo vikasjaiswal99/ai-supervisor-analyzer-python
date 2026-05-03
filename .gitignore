@@ -1,0 +1,21 @@
+# Node / frontend
+frontend/node_modules/
+frontend/build/
+
+# Python / backend
+backend/venv/
+backend/venv311/
+backend/__pycache__/
+backend/routes/__pycache__/
+*.py[cod]
+
+# Test / tooling caches
+.pytest_cache/
+
+# Local run artifacts
+run-logs/
+gcm-diagnose.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
